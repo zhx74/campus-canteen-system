@@ -2,15 +2,17 @@
 
 **技术栈**
 
-后端：Java 17 + Spring Boot 3 + MyBatis + MySQL + Redis + Druid
- -消息队列：RabbitMQ（x-delayed-message 延时队列 + 普通交换机） - 缓存方案：Caffeine 本地缓存 + Redisson 分布式锁防超卖
- -限流熔断：Resilience4j（500 QPS 限流 + 支付服务熔断）
- -实时通信：WebSocket（订单状态推送，延迟 <500ms）
- -任务调度：Spring Task（兜底）
- -认证：JWT 多角色无状态认证
- -文档：Knife4j + OpenAPI 3
- -监控：Micrometer Tracing + Prometheus
- -支付：微信支付 v3 + 阿里云 OSS
+开发语言：Java 17
+框架：Spring Boot 3.2.5 + Spring AI 1.0.0
+支付：微信支付 v3 + 阿里云 OSS
+持久层框架：MyBatis 3.0.3
+消息队列：RabbitMQ（延时队列 x-delayed-message）
+缓存：Caffeine 本地缓存 + Redis
+分布式锁：Redisson
+限流熔断：Resilience4j
+实时通信：WebSocket
+任务调度：Spring Task（兜底）
+链路监控：Micrometer Tracing + Prometheus
  
 
 **项目结构**
